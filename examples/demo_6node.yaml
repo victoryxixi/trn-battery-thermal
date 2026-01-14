@@ -1,0 +1,11 @@
+num_nodes: 6
+t_start: 0.0
+t_end: 1500.0
+dt_normal: 0.05
+dt_reduced: 0.05
+c_dot_threshold: 1e-6
+method: LSODA
+atol: 1e-6
+rtol: 1e-4
+output_dir: outputs
+prefix: demo6
